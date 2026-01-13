@@ -1,0 +1,15 @@
+# Core Dependencies - Python 3.11+
+langchain==0.3.14
+langgraph==0.2.60
+langchain-openai==0.2.14
+langchain-core==0.3.28
+
+# Utilities
+python-dotenv==1.0.1
+pydantic==2.10.6
+typing-extensions==4.12.2
+
+# Optional: For production deployment
+# flask==3.1.0  # For WhatsApp webhook
+# redis==5.2.1  # For session storage
+# gunicorn==23.0.0  # Production WSGI server
